@@ -32,6 +32,9 @@
   - npm run publish:lastest
 
 ## comment ca marche
+- lerna
+ - npm test, npm run build, npm start
+ - publish 
 - treantjs
 - components
   - design
