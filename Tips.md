@@ -1,6 +1,7 @@
 ## CSS
 - http://youmightnotneedjs.com/
 - http://bulma.io/
+- https://github.com/daneden/animate.css
 
 ## JS
 - https://github.com/carteb/carte-blanche
