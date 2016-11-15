@@ -9,3 +9,5 @@
 
 ## styleguides examples
 - http://rizzo.lonelyplanet.com/styleguide/
+- http://blueprintjs.com/docs/#components.toaster
+- https://getuikit.com/docs/notify.html
