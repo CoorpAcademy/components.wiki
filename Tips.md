@@ -8,6 +8,9 @@
 - https://github.com/carteb/carte-blanche
 - https://medium.com/javascript-inside/why-the-hipsters-recompose-everything-23ac08748198#.c6pizecqf
 
+## react components libs
+- https://github.com/grommet/grommet/tree/master/src/js/components
+
 ## styleguides examples
 - http://rizzo.lonelyplanet.com/styleguide/
 - http://blueprintjs.com/docs/#components.toaster
