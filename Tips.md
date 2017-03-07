@@ -1,8 +1,11 @@
 ## CSS
 - http://youmightnotneedjs.com/
 - http://bulma.io/
-- https://github.com/daneden/animate.css
 - http://tachyons.io/
+
+#### animations
+- https://github.com/daneden/animate.css
+- https://github.com/IanLunn/Hover/blob/master/css/hover.css ([demo](http://ianlunn.github.io/Hover/))
 
 ## JS
 - https://github.com/carteb/carte-blanche
